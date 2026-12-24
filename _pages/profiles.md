@@ -331,11 +331,5 @@ nav_order: 2
       <div class="person-title">Undergraduate Student</div>
       <div class="person-email"></div>
     </div>
-    <div class="person-card">
-      <div class="person-avatar">📚</div>
-      <div class="person-name">CHO, EunSe</div>
-      <div class="person-title">Undergraduate Student</div>
-      <div class="person-email"></div>
-    </div>
   </div>
 </div>
