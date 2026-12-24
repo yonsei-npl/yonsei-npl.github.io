@@ -149,6 +149,17 @@ We are looking for new members. If you are interested, please [contact us](mailt
       <span class="research-card-description">Probing the 3D structure of protons and nuclei through electron-ion collisions at the future Electron Ion Collider at BNL.</span>
     </div>
   </a>
+  <!-- Theme 5 -->
+  <a href="{{ '/projects/' | relative_url }}" class="research-card">
+    <img src="{{ '/assets/img/alice_tpc_foundation_model.jpg' | relative_url }}" alt="Illustration of particle tracks in the ALICE Time Projection Chamber">
+    <div class="research-card-content">
+      <div class="research-card-icon" style="margin-bottom: 0.6rem;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="m6.6 7.2 3.8 3.6"/><path d="m6.6 16.8 3.8-3.6"/><path d="m13.6 10.8 3.8-3.6"/><path d="m13.6 13.2 3.8 3.6"/></svg>
+      </div>
+      <strong class="research-card-title">Foundation model</strong>
+      <span class="research-card-description">Developing foundation models for particle tracking and heavy-ion collision data analysis in the ALICE Time Projection Chamber (TPC).</span>
+    </div>
+  </a>
 </div>
 
 ---
